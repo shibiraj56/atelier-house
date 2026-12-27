@@ -1,0 +1,155 @@
+{
+  "project": "Phase 05 unique furniture photography",
+  "status": "IN_PROGRESS",
+  "completedBatches": [
+    {
+      "batchId": "batch-001",
+      "sourceSheet": "public/images/furniture/batches/batch-001-sofa-cot-tv-coffee-sheet.png",
+      "generationType": "AI-generated illustrative demo imagery",
+      "quadrants": [
+        {
+          "productId": "bharat-wooden-three-seater",
+          "sku": "AH-BHARAT-WOODEN-THREE-SEATER",
+          "quadrant": "top-left",
+          "output": "public/images/furniture/products/AH-BHARAT-WOODEN-THREE-SEATER-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "single-teak-cot",
+          "sku": "AH-SINGLE-TEAK-COT",
+          "quadrant": "top-right",
+          "output": "public/images/furniture/products/AH-SINGLE-TEAK-COT-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "marina-low-tv-unit",
+          "sku": "AH-MARINA-LOW-TV-UNIT",
+          "quadrant": "bottom-left",
+          "output": "public/images/furniture/products/AH-MARINA-LOW-TV-UNIT-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "kovai-round-coffee-table",
+          "sku": "AH-KOVAI-ROUND-COFFEE-TABLE",
+          "quadrant": "bottom-right",
+          "output": "public/images/furniture/products/AH-KOVAI-ROUND-COFFEE-TABLE-primary-1600.webp",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "batchId": "batch-002",
+      "sourceSheet": "public/images/furniture/batches/batch-002-sofa-recliner-sheet.png",
+      "generationType": "AI-generated illustrative demo imagery",
+      "quadrants": [
+        {
+          "productId": "kovai-fabric-three-seater",
+          "sku": "AH-KOVAI-FABRIC-THREE-SEATER",
+          "quadrant": "top-left",
+          "output": "public/images/furniture/products/AH-KOVAI-FABRIC-THREE-SEATER-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "chola-l-shaped-sofa",
+          "sku": "AH-CHOLA-L-SHAPED-SOFA",
+          "quadrant": "top-right",
+          "output": "public/images/furniture/products/AH-CHOLA-L-SHAPED-SOFA-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "madras-five-seater-sofa-set",
+          "sku": "AH-MADRAS-FIVE-SEATER-SOFA-SET",
+          "quadrant": "bottom-left",
+          "output": "public/images/furniture/products/AH-MADRAS-FIVE-SEATER-SOFA-SET-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "rameswaram-recliner-chair",
+          "sku": "AH-RAMESWARAM-RECLINER-CHAIR",
+          "quadrant": "bottom-right",
+          "output": "public/images/furniture/products/AH-RAMESWARAM-RECLINER-CHAIR-primary-1600.webp",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "batchId": "batch-003",
+      "sourceSheet": "public/images/furniture/batches/batch-003-seating-sheet.png",
+      "generationType": "AI-generated illustrative demo imagery",
+      "quadrants": [
+        {
+          "productId": "nilgiri-accent-chair",
+          "sku": "AH-NILGIRI-ACCENT-CHAIR",
+          "quadrant": "top-left",
+          "output": "public/images/furniture/products/AH-NILGIRI-ACCENT-CHAIR-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "kanchi-wooden-armchair",
+          "sku": "AH-KANCHI-WOODEN-ARMCHAIR",
+          "quadrant": "top-right",
+          "output": "public/images/furniture/products/AH-KANCHI-WOODEN-ARMCHAIR-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "trichy-compact-two-seater",
+          "sku": "AH-TRICHY-COMPACT-TWO-SEATER",
+          "quadrant": "bottom-left",
+          "output": "public/images/furniture/products/AH-TRICHY-COMPACT-TWO-SEATER-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "velachery-corner-sofa",
+          "sku": "AH-VELACHERY-CORNER-SOFA",
+          "quadrant": "bottom-right",
+          "output": "public/images/furniture/products/AH-VELACHERY-CORNER-SOFA-primary-1600.webp",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "batchId": "batch-004",
+      "sourceSheet": "public/images/furniture/batches/batch-004-seating-bed-sheet.png",
+      "generationType": "AI-generated illustrative demo imagery",
+      "quadrants": [
+        {
+          "productId": "kumbakonam-upholstered-lounge-chair",
+          "sku": "AH-KUMBAKONAM-UPHOLSTERED-LOUNGE-CHAIR",
+          "quadrant": "top-left",
+          "output": "public/images/furniture/products/AH-KUMBAKONAM-UPHOLSTERED-LOUNGE-CHAIR-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "salem-cane-sofa",
+          "sku": "AH-SALEM-CANE-SOFA",
+          "quadrant": "top-right",
+          "output": "public/images/furniture/products/AH-SALEM-CANE-SOFA-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "erode-cushion-sofa",
+          "sku": "AH-ERODE-CUSHION-SOFA",
+          "quadrant": "bottom-left",
+          "output": "public/images/furniture/products/AH-ERODE-CUSHION-SOFA-primary-1600.webp",
+          "status": "accepted"
+        },
+        {
+          "productId": "double-wooden-cot",
+          "sku": "AH-DOUBLE-WOODEN-COT",
+          "quadrant": "bottom-right",
+          "output": "public/images/furniture/products/AH-DOUBLE-WOODEN-COT-primary-1600.webp",
+          "status": "accepted"
+        }
+      ]
+    }
+  ],
+  "lastCompletedBatch": "batch-039",
+  "lastBatchSourceSheet": "public/images/furniture/batches/batch-036-lifestyle-editorial.png",
+  "lastBatchProducts": [],
+  "remainingProductCount": 0,
+  "remainingEditorialTargets": {
+    "categoryCovers": 0,
+    "collectionCovers": 0,
+    "lifestyleGallery": 0
+  }
+}
