@@ -49,11 +49,13 @@ The two skipped checks are the existing intentional visual/mobile-navigation exc
 
 ## Git and deployment
 
-- Required commit message: `fix: restore page scroll on navigation and improve sticky header`.
-- GitHub push and live Vercel verification are recorded below after the commit/push step.
+- Repair commit: `1e177e851ef976dc451bde387a1f426e61e612c2` (`fix: restore page scroll on navigation and improve sticky header`).
+- GitHub push: PASS; `main` was pushed to `origin/main` without force-pushing.
+- Live Vercel routes `/`, `/shop`, `/collections`, `/contact` and the representative WebP asset returned HTTP 200.
+- Live browser verification: Shop was scrolled to 2,896 px, navigation to New Arrivals landed at 0 px, and the header reported `position: sticky`, `z-index: 50` and `rgb(250, 248, 244)`.
 - Connected Supabase acceptance remains separate from offline demo acceptance.
 - Phase 07 performance deferral and existing production architecture are preserved.
 
 ## Final acceptance
 
-The targeted Phase 08.1.1 navigation and sticky-header repair is accepted locally. The release commit and remote push status must be added to this document before deployment handoff.
+The targeted Phase 08.1.1 navigation and sticky-header repair is accepted locally and verified on the accessible Vercel deployment. The required repair commit is present on `origin/main`.
