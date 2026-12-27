@@ -3,6 +3,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import crypto from 'node:crypto'
+import prettier from 'prettier'
 import sharp from 'sharp'
 
 const root = process.cwd()
@@ -491,10 +492,11 @@ for (const name of originalNames) {
     ...sourceRegister[name],
   })
 }
-fs.writeFileSync(
-  path.join(root, 'docs/image-asset-manifest.json'),
-  `${JSON.stringify({ generatedAt: new Date().toISOString(), licence: 'Unsplash License', originals }, null, 2)}\n`,
+const manifest = await prettier.format(
+  JSON.stringify({ generatedAt: new Date().toISOString(), licence: 'Unsplash License', originals }),
+  { parser: 'json' },
 )
+fs.writeFileSync(path.join(root, 'docs/image-asset-manifest.json'), manifest)
 
 const primaryAssets = productMatches.map((product) => ({ ...product, asset: assetFor(product) }))
 const primaryAssetSet = new Set(primaryAssets.map((item) => item.asset))

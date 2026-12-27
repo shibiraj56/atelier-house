@@ -1,3 +1,4 @@
 tests/evidence/*.json
 tests/evidence/performance/*.json
+docs/image-asset-manifest.json
 portable/

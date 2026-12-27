@@ -40,7 +40,7 @@ export function SiteHeader() {
   }, [])
   return (
     <header
-      className="sticky top-0 z-30 border-b border-walnut/10 bg-ivory/95 shadow-[0_8px_28px_rgba(89,69,54,0.04)] backdrop-blur-sm"
+      className="sticky top-0 z-50 isolate border-b border-walnut/10 bg-ivory shadow-[0_8px_28px_rgba(89,69,54,0.08)] backdrop-blur-sm"
       data-testid="site-header"
     >
       <div className="bg-walnut px-4 py-2 text-center text-[10px] uppercase tracking-[0.2em] text-white">
